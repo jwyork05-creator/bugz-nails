@@ -1,0 +1,10 @@
+{
+  "description": "Showcase press-on nail sets and nail art in a customizable portfolio with a lacey violet grunge aesthetic and matching Bugz branding.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

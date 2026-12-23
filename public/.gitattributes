@@ -1,0 +1,8 @@
+# AgentPlat packages this default favicon directly from source without LFS hydration.
+favicon.png -filter -diff -merge -text
+
+# Keep the bundled site and Shopify assets available in ordinary clones.
+*.png -filter -diff -merge -text
+*.jpeg -filter -diff -merge -text
+*.webp -filter -diff -merge -text
+*.zip -filter -diff -merge -text
